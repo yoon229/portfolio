@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YOON ARCHIVE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Local React 18 & HTM runtime (works offline & over file:// or http://) -->
+    <script src="vendor/react.production.min.js" defer></script>
+    <script src="vendor/react-dom.production.min.js" defer></script>
+    <script src="vendor/htm.umd.js" defer></script>
+
+    <!-- Editable site configuration & auto-discovered asset manifest -->
+    <script src="data/site-config.js" defer></script>
+    <script src="data/works-manifest.js" defer></script>
+
+    <!-- SPA Router & React Components -->
+    <script src="src/router.js" defer></script>
+    <script src="src/components/Header.js" defer></script>
+    <script src="src/components/IntroView.js" defer></script>
+    <script src="src/components/ArchiveGrid.js" defer></script>
+    <script src="src/components/WorkDetail.js" defer></script>
+    <script src="src/components/AboutView.js" defer></script>
+    <script src="src/App.js" defer></script>
+  </body>
+</html>
